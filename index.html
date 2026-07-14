@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Músicas Geek | Sintonize sua vida!</title>
+<!-- Colocando a logo na aba da página   -->
+<link rel="stylesheet" href="./img/img9.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-area">
+            <i class="fa-solid fa-headset logo-icon"></i>
+            <h1 class="title">Músicas Geek</h1>
+        </div>
+
+        <div class="accessibility-voice-panel">
+    <button id="toggle-voice-btn" class="voice-btn" title="Ativar/Desativar Leitura de Tela">
+        <i class="fa-solid fa-volume-xmark" id="voice-icon"></i> 
+        <span id="voice-status-text">Leitor Desativado</span>
+    </button>
+    
+    <div id="voice-options" class="voice-options hidden">
+        <label for="voice-gender-select" class="voice-label">Voz:</label>
+        <select id="voice-gender-select" class="voice-select">
+            <option value="female">Feminina</option>
+            <option value="male">Masculina</option>
+        </select>
+    </div>
+</div>
+
+<button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar Tema">
+    <i class="fa-solid fa-moon" id="theme-icon"></i>
+</button>
+        <nav class="nav-menu">
+            <a href="#slider-section" class="nav-link">Destaques</a>
+            <a href="#cards-section" class="nav-link">Playlists</a>
+            <a href="#contato" class="nav-link">Contato</a>
+        </nav>
+    </header>
+
+    <section id="slider-section" class="slider-container">
+        <div class="slider">
+            <div class="slide active">
+                <img src="./img/img1.jpg" alt="Anime Beats">
+                <div class="slide-caption">Plutão</div>
+            </div>
+            <div class="slide">
+                <img src="./img/img2.jpg" alt="Epic Orchestral">
+                <div class="slide-caption">Venus</div>
+            </div>
+            <div class="slide">
+                <img src="./img/img3.jpg" alt="Synthwave Retro">
+                <div class="slide-caption">Sexta</div>
+            </div>
+            <div class="slide">
+                <img src="./img/img4.jpg" alt="Chiptune Lo-Fi">
+                <div class="slide-caption">Voz do Silêncio</div>
+            </div>
+            <div class="slide">
+                <img src="./img/img5.jpg" alt="K-Pop & J-Rock">
+                <div class="slide-caption">Saturno</div>
+            </div>
+            <div class="slide">
+                <img src="./img/img6.jpg" alt="Cyberpunk Beats">
+                <div class="slide-caption">Amarelinha</div>
+            </div>
+            <div class="slide">
+                <img src="./img/img7.jpg" alt="Fantasy Folk">
+                <div class="slide-caption"></div>Sozinho pra Sempre
+            </div>
+            <div class="slide">
+                <img src="./img/img8.jpg" alt="Geek Rap">
+                <div class="slide-caption">Insuficiência cósmica</div>
+            </div>
+
+            <button class="prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+            <button class="next-btn" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <main id="cards-section" class="cards-container">
+        <h2 class="section-title">Explore as Estações Geek</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img2.jpg" alt="Card 1">
+                </div>
+                <h3>Shonen Vibe</h3>
+                <p>Grite o seu poder com as trilhas mais épicas dos animes de batalha.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img1.jpg" alt="Card 2">
+                </div>
+                <h3>Boss Battle</h3>
+                <p>Músicas tensas para enfrentar o último chefe do seu jogo favorito.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img4.jpg" alt="Card 3">
+                </div>
+                <h3>Cyber Night</h3>
+                <p>Sintetizadores futuristas para codificar ou navegar na rede.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img3.jpg" alt="Card 4">
+                </div>
+                <h3>Taverna do RPG</h3>
+                <p>Flautas, violinos e o aconchego de uma fogueira medieval digital.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img6.jpg" alt="Card 5">
+                </div>
+                <h3>Arcade Nostalgia</h3>
+                <p>O som puro dos 8 e 16-bits que marcaram gerações nos fliperamas.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img5.jpg" alt="Card 6">
+                </div>
+                <h3>Mecha Beats</h3>
+                <p>Grave pesado e metal mecânico para pilotar robôs gigantes.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img7.jpg" alt="Card 7">
+                </div>
+                <h3>Cosplay Party</h3>
+                <p>As músicas mais dançantes das maiores convenções geek do mundo.</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="./img/img8.jpg" alt="Card 8">
+                </div>
+                <h3>Vocaloid & Virtual</h3>
+                <p>Estrelas holográficas e a revolução da música sintética japonesa.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="contato">
+        <div class="social-links">
+            <a href="#" class="social-icon facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Músicas Geek. Todos os direitos reservados. Feito para verdadeiros fãs.</p>
+    </footer>
+
+    <a href="https://wa.me/5500999999999?text=Olá!%20Curti%20o%20Músicas%20Geek!" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+
+
+    <div class="mini-player">
+        <div class="player-disk" id="player-disk">
+            <i class="fa-solid fa-compact-disc"></i>
+        </div>
+        
+        <div class="player-controls">
+            <div class="player-info">
+                <span class="track-name">Ego😈</span>
+                <span class="track-artist">VMZ</span>
+            </div>
+            
+            <div class="player-buttons">
+                <button id="play-pause-btn" class="control-btn" aria-label="Play/Pause">
+                    <i class="fa-solid fa-play" id="play-icon"></i>
+                </button>
+                <div class="progress-container" id="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+            </div>
+        </div>
+
+        <audio id="audio-track" src="./musicas/VMZ - Ego (Gojo) Feat. Nikmouu - VMZ (youtube).mp3"></audio>
+    </div>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
